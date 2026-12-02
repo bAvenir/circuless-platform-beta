@@ -102,10 +102,14 @@ If the deploy fails on permissions, check **Settings → Pages → Source = GitH
 
 | | |
 |---|---|
-| `security_requirements.md` | The TRL 5 security requirements, mandatory and recommended |
-| `compliance-assessment.md` | Every requirement, with a verdict and the evidence |
-| `audit-functionality-and-security.md` | What the platform does and what it must satisfy, with how to demonstrate each |
+| `unpublished/security_requirements.md` | The TRL 5 security requirements, mandatory and recommended |
+| `unpublished/WP1_requirements.md` | The verbatim WP1 baseline from D1.1 §3 — never edited once here |
+| `unpublished/WP2_requirements.md` | What the beta delivers against each requirement, and where it falls short |
+| `unpublished/security-measures_developers.md`, `who-runs-what.md`, `what-it-does-not-do.md` | Finished pages, withheld from the site |
 | `CLAUDE.md` | The repository's own conventions, including the stable identifier series |
+
+The compliance assessment and the functionality audit are **not in this repository**:
+they are in `../_compliance/`, beside it and outside any repository.
 
 The arc42 chapters, the decision log (D1–D35 as ADRs) and the working design documents
 belong here too and are not all in yet.

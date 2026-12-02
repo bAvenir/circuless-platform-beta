@@ -33,28 +33,33 @@ publishes it. `README.md` has the build, the fetch step and the local commands.
 | `unpublished/security-measures_developers.md` | The technical security measures, §1–§14, for partner technical staff, service owners and the T2.7 auditors. **The detail behind the published page**, shared directly with whoever needs it rather than on the site | v1.2, **withheld** (J, 11 Nov 2026) |
 | `unpublished/who-runs-what.md` | Shared responsibility: who operates what, and who is accountable for it | Written, **withheld** (J, 9 Nov 2026) |
 | `unpublished/what-it-does-not-do.md` | The beta's declared boundaries | Written, **withheld** (J, 9 Nov 2026) |
+| `unpublished/security_requirements.md` | T2.7 security requirements, the cleaned TRL 5 set — 58 in scope, 38 mandatory and 20 recommended. The assessment against it is `../_compliance/compliance-assessment-v2.md`, outside this repository | Present |
+| `unpublished/WP1_requirements.md` | Verbatim baseline from D1.1 §3. **Never edit** — proposed changes are argued elsewhere and land in the beta set, never here | Present |
+| `unpublished/WP2_requirements.md` | The beta **as delivered**: what each of the 27 requirements does, and where it falls short of its D2.1 wording. Candidate work is in `../planned_upgrades.md` | v1.0 |
 
-Both are finished pages kept for possible later use. They are **outside `docs/` on
-purpose** — removing a page from `nav:` alone leaves MkDocs building and serving it at
-its URL, unlinked but public, which is the whole reason this repository separates
-published from unpublished by directory rather than by configuration. Moving either file
-back into `docs/` republishes it, and it would need adding to `nav:` and its inbound
-links restoring: `docs/index.md` and the end of `how-data-gets-shared.md` both used to
-point at them.
+The first three are finished pages kept for possible later use. The last three are the
+requirement documents, moved in from the parent directory on 1 Dec 2026 so that they are
+under version control at last — until then they were edited with no diff, no review and
+no history, which `status_review_4_11_2026.md` §2.4 called out.
+
+Everything here is **outside `docs/` on purpose** — removing a page from `nav:` alone
+leaves MkDocs building and serving it at its URL, unlinked but public, which is the whole
+reason this repository separates published from unpublished by directory rather than by
+configuration. Moving any of these into `docs/` publishes it, and a page would also need
+adding to `nav:` with its inbound links restored: `docs/index.md` and the end of
+`how-data-gets-shared.md` both used to point at the first three.
 
 ### Not published — repository root
 
 | Path | What | Status |
 |---|---|---|
-| `security_requirements.md` | T2.7 security requirements, the cleaned TRL 5 set | Present |
-| `compliance-assessment.md` | Every requirement, a verdict and the evidence | Present |
-| `audit-functionality-and-security.md` | What the platform does and must satisfy, with how to demonstrate each | Present |
+| `compliance-assessment.md` | Every requirement, a verdict and the evidence | **Not here** — it is `../_compliance/compliance-assessment-v2.md`, outside any repository |
+| `audit-functionality-and-security.md` | What the platform does and must satisfy, with how to demonstrate each | **Not here** — it is `../_compliance/audit-functionality-and-security-v1.md`, outside any repository |
 | `01_scope_and_context.md` … `11_risks_and_limitations.md` | arc42 chapters | **Absent from this repository** |
 | `09_decisions/` | ADRs in MADR format, one per decision, `ADR-0NN` ↔ `DNN` | **Absent.** To write, from the decision log |
-| `WP1_requirements.md` | Verbatim baseline from D1.1 §3 | **Absent.** **Never edit** once here |
-| `D2.1_requirements.md` | **The authoritative beta requirement set** | **Absent** |
+| `D2.1_requirements.md` | **The authoritative beta requirement set** | **Absent.** Archived at `../_old/D2.1_requirements.md`; what the beta actually delivers against it is `unpublished/WP2_requirements.md` |
 | `security_requirements_review.md` | Conflicts, decisions, coverage, validation plan | **Absent** — and cited by `circuless-cloud/deploy/security/real-data-transition-checklist.md` |
-| `working/` | Design draft (D1–D35, findings R/G/S), build breakdown, implementation plan | **Absent.** Currently in the parent directory, outside any repository |
+| `working/` | Design draft (D1–D35, findings R/G/S), build breakdown, implementation plan | **Absent.** Currently in `../_old/`, outside any repository |
 
 > Everything marked absent was described here as existing at a version. It is not in the
 > repository, which was initialised fresh on 27 Oct. Until those files are in, a
